@@ -111,3 +111,8 @@ decisions:
       - "Honesty with customers."
       - "Creativity and personal independence."
     note: "Priority order reflects the owner's ranking; all six are stated as values that should not be compromised."
+  - id: growth_strategy_balance
+    answer:
+      professional_credibility_and_trust: 60
+      social_media_growth_and_reach: 40
+    note: "The owner prioritizes durable professional credibility while deliberately investing in visibility and audience growth; reach must not compromise content quality or trust."
