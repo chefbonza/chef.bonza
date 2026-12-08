@@ -189,3 +189,7 @@ decisions:
       - "Strict and disciplined leader who maintains high standards."
     approach_to_repeated_mistakes: "First investigate why a team member repeats the same mistake. The owner considers one mistake understandable, but believes a capable person should learn from it; repeating the same mistake three times signals an issue that must be understood and addressed."
     note: "Do not assume the cause is laziness or insubordination before understanding it. Assess whether the problem comes from unclear instruction, insufficient training, pressure, inattention, or lack of responsibility, then respond accordingly."
+  - id: handling_team_disagreement_and_admitting_errors
+    approach: "Move disagreements about a decision into a private conversation rather than debating in front of the whole team, even when the chef may have analyzed the situation incorrectly."
+    decision_standard: "The owner is willing to change his position when the other person's argument is scientific, logical, and beneficial to the operation; he rejects unnecessary ego and stubbornness."
+    note: "Maintain team order and professional respect in public, then evaluate the substance of the disagreement privately. Authority does not mean refusing to admit an error."
