@@ -137,3 +137,10 @@ decisions:
       - "Professional culinary technique."
       - "The chef's personality."
     note: "The food's taste is the primary memory; technique and the chef's personality reinforce the experience."
+  - id: dish_creation_starting_point
+    priorities:
+      - "A flavor or ingredient combination that first forms in the chef's mind."
+      - "Reimagining a classic dish."
+      - "Starting from a cooking technique."
+      - "A completely personal idea without a defined model."
+    note: "This is the owner's stated order of usual creative starting points, not an exclusive rule for every dish."
