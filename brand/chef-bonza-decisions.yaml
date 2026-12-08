@@ -163,3 +163,6 @@ decisions:
   - id: taste_and_visual_presentation_standard
     answer: "Taste is the non-negotiable priority. Presentation also matters: a delicious dish deserves to look beautiful. The visual experience should attract the guest first, then the flavor should surprise and satisfy them when they eat."
     note: "The intended sequence is visual attraction followed by a memorable taste experience; presentation must support, never replace, exceptional flavor."
+  - id: ingredient_quality_and_premium_philosophy
+    answer: "Prioritize healthy, high-quality ingredients, with a preference for organic products. Premium quality does not come from expensive ingredients alone; thoughtful technique and creativity can turn healthy, organic, and accessible ingredients into a premium dish."
+    note: "Ingredient price is not the measure of a dish's premium character. The owner's stated direction is health-conscious ingredient selection and craftsmanship. Organic and healthy should not automatically be treated as synonyms; ingredient choices and preparation still matter."
