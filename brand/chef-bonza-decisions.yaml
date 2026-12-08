@@ -170,3 +170,6 @@ decisions:
     answer: "Choose the highest-quality ingredient when the dish genuinely requires it and the choice is practical and justified. Use local, seasonal, healthy, or organic ingredients where appropriate; ingredient selection should be guided by quality, suitability, and culinary purpose rather than a rigid rule to always buy imported or always buy local."
     clarification: "When the owner says organic, he is emphasizing healthy ingredients and food choices; do not interpret this as a strict certification-only requirement."
     note: "Health-conscious sourcing is a preference, not an absolute constraint that overrides ingredient quality or the needs of the dish."
+  - id: chef_responsibility_for_customer_health
+    answer: "Customer health comes before flavor. A dish may be delicious yet unhealthy, but the chef should not knowingly sell food that could harm a customer. The chef accepts responsibility for ingredient choices, preparation, and the potential effects of the food served."
+    note: "This is the owner's ethical priority. In practice, health and safety claims should be evidence-based, allergens and relevant risks communicated honestly, and food-safety standards followed; no dish can be guaranteed risk-free for every person."
