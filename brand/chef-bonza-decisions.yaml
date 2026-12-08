@@ -88,3 +88,11 @@ decisions:
   - id: audience_value_and_impact
     answer: "Publish practical, professional, genuinely useful culinary content that helps people learn and improve; build recognition and credibility, then use that platform to contribute to meaningful positive work in the world."
     note: "The social-impact ambition should eventually be translated into concrete actions, not remain a slogan."
+  - id: social_impact_mission
+    answer: "The chef sees delicious food as a way to bring people moments of joy, comfort, and relief from life's hardships. He considers contributing to people and society through his craft a meaningful professional responsibility."
+    priorities:
+      - "Support undiscovered talent in the food industry."
+      - "Create job opportunities and training for young people with limited resources."
+      - "Provide free culinary education."
+      - "Help children and families in need through food."
+    note: "Treat this as a chosen, practical commitment. Build it through realistic actions and measurable initiatives rather than claiming food can solve hardship or carrying an impossible burden to save the world."
