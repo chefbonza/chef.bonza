@@ -176,3 +176,6 @@ decisions:
   - id: menu_integrity_and_unavailable_ingredients
     answer: "If the required ingredient quality or standard is unavailable, explain the situation honestly to the customer and suggest a suitable alternative. Temporarily remove the dish from the menu rather than serve a compromised version without the customer's informed agreement."
     note: "Protect menu integrity and customer trust; a temporary menu removal is preferable to lowering the promised standard."
+  - id: response_to_negative_feedback_on_original_dishes
+    answer: "The owner is not defensive or authoritarian about dishes he creates. He expects to recognize quality problems before customers do, but takes negative feedback seriously, evaluates whether it reveals a real issue, and remains flexible enough to improve or change the dish."
+    note: "Creative ownership does not mean attachment to an idea at the expense of quality; customer feedback is considered evidence to assess, not an order to follow blindly."
