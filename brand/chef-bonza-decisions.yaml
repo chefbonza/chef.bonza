@@ -96,3 +96,9 @@ decisions:
       - "Provide free culinary education."
       - "Help children and families in need through food."
     note: "Treat this as a chosen, practical commitment. Build it through realistic actions and measurable initiatives rather than claiming food can solve hardship or carrying an impossible burden to save the world."
+  - id: initial_social_impact_actions
+    priorities:
+      - "Create employment opportunities for talented young people through Chef Bonza food ventures."
+      - "Offer free culinary training and education."
+      - "Use the Chef Bonza food brand to help people in need with quality food."
+    note: "These are long-term intended actions, not claims that programs or jobs already exist."
