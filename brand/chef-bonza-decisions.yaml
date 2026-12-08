@@ -173,3 +173,6 @@ decisions:
   - id: chef_responsibility_for_customer_health
     answer: "Customer health comes before flavor. A dish may be delicious yet unhealthy, but the chef should not knowingly sell food that could harm a customer. The chef accepts responsibility for ingredient choices, preparation, and the potential effects of the food served."
     note: "This is the owner's ethical priority. In practice, health and safety claims should be evidence-based, allergens and relevant risks communicated honestly, and food-safety standards followed; no dish can be guaranteed risk-free for every person."
+  - id: menu_integrity_and_unavailable_ingredients
+    answer: "If the required ingredient quality or standard is unavailable, explain the situation honestly to the customer and suggest a suitable alternative. Temporarily remove the dish from the menu rather than serve a compromised version without the customer's informed agreement."
+    note: "Protect menu integrity and customer trust; a temporary menu removal is preferable to lowering the promised standard."
