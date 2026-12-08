@@ -160,3 +160,6 @@ decisions:
       carbonara: "The owner considers the egg-yolk base, defining cheese, and preparation technique essential; the protein component may be replaced, for example with salmon."
       risotto: "The owner considers al-dente rice, starch development, and the correct creamy consistency essential; the protein component may be changed."
     note: "Innovation should distinguish between a dish's defining foundations and components that can be adapted without losing its culinary identity."
+  - id: taste_and_visual_presentation_standard
+    answer: "Taste is the non-negotiable priority. Presentation also matters: a delicious dish deserves to look beautiful. The visual experience should attract the guest first, then the flavor should surprise and satisfy them when they eat."
+    note: "The intended sequence is visual attraction followed by a memorable taste experience; presentation must support, never replace, exceptional flavor."
