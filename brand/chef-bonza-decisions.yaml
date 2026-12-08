@@ -1,0 +1,41 @@
+schema_version: 1
+brand: Chef Bonza
+owner: Ramin Shaban
+record_status: owner-confirmed
+interview_language: fa
+decisions:
+  - id: positioning_primary_goal
+    answer: "Build an internationally recognized and respected professional chef identity while producing culinary content."
+    note: "Content supports professional credibility; it does not replace the chef identity."
+  - id: culinary_scope
+    answer: "A multi-skilled chef focused on Italian and international cuisine."
+  - id: professional_signature
+    answers:
+      - "Creativity and developing original dishes."
+      - "Combining technique, creativity, and respect for culinary authenticity."
+  - id: content_pillars
+    answers:
+      - "Professional cooking techniques and recipes."
+      - "Real behind-the-scenes kitchen work and chef life."
+      - "Creating distinctive dishes from idea to execution."
+  - id: target_audiences
+    answers:
+      - "Professional chefs and food-industry professionals."
+      - "People interested in cooking."
+      - "Restaurant owners, investors, and food brands."
+  - id: business_directions
+    answers:
+      - "Launching a restaurant or independent food brand."
+      - "Commercial collaborations with reputable brands and content partnerships."
+  - id: three_year_priority
+    answer: "Turn Chef Bonza into a recognized personal brand with professional credibility and reputable commercial collaborations."
+  - id: language_strategy
+    answer:
+      primary_international_brand_language: English
+      local_business_language: Turkish
+      secondary_audience_language: Persian
+    notes:
+      - "Brand identity, website, and core international positioning should be English-first."
+      - "Turkish matters for current business, professional relationships, and the local market in Istanbul and Türkiye."
+      - "Persian remains a complementary language for a secondary audience."
+      - "Content production should reflect current language ability; spoken English should improve progressively."
