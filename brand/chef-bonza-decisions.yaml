@@ -151,3 +151,6 @@ decisions:
       main_courses: "Aim to surprise the guest with the dish."
       desserts: "Use appealing contrasts between flavors."
     note: "The approach is context-dependent; no single flavor principle should dominate every course."
+  - id: culinary_tradition_and_evolution
+    answer: "Preserve respect for culinary tradition and authenticity while allowing thoughtful innovation when it genuinely improves the dish. Traditional dishes may be updated in flavor and presentation to create a better experience, not to destroy their identity. A completely different creation may sometimes be appropriate, but it should have a clear culinary purpose."
+    note: "The owner's approach is evolution rather than destruction: improve traditional food where justified, and let creativity move beyond tradition when the result has a meaningful reason."
