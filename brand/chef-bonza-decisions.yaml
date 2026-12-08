@@ -131,3 +131,9 @@ decisions:
       note: "The owner selected this as the single quality he most wants to make part of Chef Bonza's own identity."
     admired_qualities_in_gordon_ramsay:
       - "Strong on-camera personality and presence."
+  - id: audience_takeaway
+    priorities:
+      - "A distinctive and different flavor that is genuinely delicious."
+      - "Professional culinary technique."
+      - "The chef's personality."
+    note: "The food's taste is the primary memory; technique and the chef's personality reinforce the experience."
