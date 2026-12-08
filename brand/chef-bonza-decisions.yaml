@@ -116,3 +116,13 @@ decisions:
       professional_credibility_and_trust: 60
       social_media_growth_and_reach: 40
     note: "The owner prioritizes durable professional credibility while deliberately investing in visibility and audience growth; reach must not compromise content quality or trust."
+  - id: admired_chef_references
+    people:
+      - "Gordon Ramsay"
+      - "Vincenzo Capuano (@capvin)"
+    note: "The owner has named these two chefs as current references; this does not mean Chef Bonza should imitate either of them."
+    admired_qualities_in_vincenzo_capuano_priority_order:
+      - "Creativity in flavor combinations."
+      - "On-camera personality."
+      - "On-camera presence and ability to command attention."
+      - "Pizza-making skill."
