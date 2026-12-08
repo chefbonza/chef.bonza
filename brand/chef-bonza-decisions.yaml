@@ -126,3 +126,8 @@ decisions:
       - "On-camera personality."
       - "On-camera presence and ability to command attention."
       - "Pizza-making skill."
+    chef_bonza_signature_choice:
+      answer: "Creativity in flavor combinations."
+      note: "The owner selected this as the single quality he most wants to make part of Chef Bonza's own identity."
+    admired_qualities_in_gordon_ramsay:
+      - "Strong on-camera personality and presence."
