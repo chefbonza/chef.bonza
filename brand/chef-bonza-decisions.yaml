@@ -154,3 +154,9 @@ decisions:
   - id: culinary_tradition_and_evolution
     answer: "Preserve respect for culinary tradition and authenticity while allowing thoughtful innovation when it genuinely improves the dish. Traditional dishes may be updated in flavor and presentation to create a better experience, not to destroy their identity. A completely different creation may sometimes be appropriate, but it should have a clear culinary purpose."
     note: "The owner's approach is evolution rather than destruction: improve traditional food where justified, and let creativity move beyond tradition when the result has a meaningful reason."
+  - id: culinary_identity_and_adaptation_boundaries
+    answer: "Preserve the defining base of a dish—its essential ingredients, technique, texture, and cooking principles—while allowing adaptable components such as the protein or main topping to change when the result remains coherent."
+    examples:
+      carbonara: "The owner considers the egg-yolk base, defining cheese, and preparation technique essential; the protein component may be replaced, for example with salmon."
+      risotto: "The owner considers al-dente rice, starch development, and the correct creamy consistency essential; the protein component may be changed."
+    note: "Innovation should distinguish between a dish's defining foundations and components that can be adapted without losing its culinary identity."
