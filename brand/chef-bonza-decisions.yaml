@@ -102,3 +102,12 @@ decisions:
       - "Offer free culinary training and education."
       - "Use the Chef Bonza food brand to help people in need with quality food."
     note: "These are long-term intended actions, not claims that programs or jobs already exist."
+  - id: non_negotiable_values
+    priorities:
+      - "Consistently high food quality."
+      - "Respect for employees and kitchen teams."
+      - "Respect for culinary authenticity and food culture."
+      - "Social responsibility."
+      - "Honesty with customers."
+      - "Creativity and personal independence."
+    note: "Priority order reflects the owner's ranking; all six are stated as values that should not be compromised."
