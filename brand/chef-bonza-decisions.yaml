@@ -182,3 +182,10 @@ decisions:
   - id: quality_cost_tradeoff_and_professional_integrity
     answer: "The owner will not knowingly lower ingredient quality just to reduce costs while maintaining the same price and promise. If quality is reduced, the price and customer expectation must be adjusted transparently; however, he generally rejects unprofessional compromises and wants to maintain the promised standard."
     note: "Cost control must not be disguised as unchanged quality. Professional integrity and honest value for the customer take priority."
+  - id: kitchen_team_leadership_and_repeated_mistakes
+    leadership_style_priorities:
+      - "Inspirational leader who earns the team's trust and respect."
+      - "Coach and educator who helps team members grow."
+      - "Strict and disciplined leader who maintains high standards."
+    approach_to_repeated_mistakes: "First investigate why a team member repeats the same mistake. The owner considers one mistake understandable, but believes a capable person should learn from it; repeating the same mistake three times signals an issue that must be understood and addressed."
+    note: "Do not assume the cause is laziness or insubordination before understanding it. Assess whether the problem comes from unclear instruction, insufficient training, pressure, inattention, or lack of responsibility, then respond accordingly."
