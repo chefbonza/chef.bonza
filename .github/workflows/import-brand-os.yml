@@ -23,7 +23,7 @@ jobs:
           set -euo pipefail
           cp .github/workflows/import-brand-os.yml /tmp/import-brand-os.yml
           git clone --depth 1 https://github.com/omidlog/brand-os-template.git /tmp/brand-os-template
-          rsync -a --delete --exclude='.git' /tmp/brand-os-template/ ./
+          rsync -a --delete --exclude='.git' --exclude='.github/workflows/' /tmp/brand-os-template/ ./
           mkdir -p .github/workflows
           cp /tmp/import-brand-os.yml .github/workflows/import-brand-os.yml
 
