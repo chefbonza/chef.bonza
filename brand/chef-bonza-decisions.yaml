@@ -39,3 +39,52 @@ decisions:
       - "Turkish matters for current business, professional relationships, and the local market in Istanbul and Türkiye."
       - "Persian remains a complementary language for a secondary audience."
       - "Content production should reflect current language ability; spoken English should improve progressively."
+  - id: brand_impression
+    answer:
+      dominant: "Creative and different chef with a recognizable personal style."
+      supporting:
+        - "Professional, high-standard chef."
+        - "Real, authentic, and approachable personality."
+  - id: culinary_signature
+    answer: "Unexpected and distinctive flavor combinations."
+  - id: creative_philosophy
+    answer: "Controlled creativity: respect culinary authenticity and fundamentals while making thoughtful, intelligent changes."
+  - id: quality_standard
+    answer: "Taste, technique, and presentation must all be at the highest level; none should be sacrificed for another."
+  - id: audience_impact
+    priorities:
+      - "Earn admiration for professional skill and credibility."
+      - "Inspire people through creativity and a distinctive culinary point of view."
+  - id: five_year_priority
+    priorities:
+      - "Become a recognized culinary content creator."
+      - "Build recognition as an international professional chef with a distinct culinary signature."
+      - "Develop a successful international restaurant brand."
+  - id: on_camera_presence
+    priorities:
+      - "Prioritize hands, techniques, process, and food over talking-head content."
+      - "Appear on camera selectively to introduce work and show personality."
+  - id: visual_identity
+    styles:
+      - "Dark and cinematic imagery with strong contrast and a premium atmosphere."
+      - "Clean and minimal brand design and graphic presentation."
+    note: "Use cinematic food imagery while keeping graphic design and brand assets clean and minimal."
+  - id: audio_identity
+    priorities:
+      - "Real kitchen sounds and ASMR: knife work, fire, dough, and cooking."
+      - "Cinematic music for selected impactful moments."
+      - "Modern dark electronic music selectively."
+  - id: audience_priority
+    priorities:
+      - "Food lovers and the general public."
+      - "Restaurant owners, food brands, and food-industry professionals."
+      - "Professional chefs and culinary practitioners as a complementary audience."
+  - id: brand_voice
+    priorities:
+      - "Serious, confident, and professional."
+      - "Friendly, natural, and authentic."
+      - "Bold and slightly mysterious."
+    note: "Professional without becoming cold or arrogant."
+  - id: audience_value_and_impact
+    answer: "Publish practical, professional, genuinely useful culinary content that helps people learn and improve; build recognition and credibility, then use that platform to contribute to meaningful positive work in the world."
+    note: "The social-impact ambition should eventually be translated into concrete actions, not remain a slogan."
