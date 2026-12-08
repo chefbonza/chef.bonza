@@ -179,3 +179,6 @@ decisions:
   - id: response_to_negative_feedback_on_original_dishes
     answer: "The owner is not defensive or authoritarian about dishes he creates. He expects to recognize quality problems before customers do, but takes negative feedback seriously, evaluates whether it reveals a real issue, and remains flexible enough to improve or change the dish."
     note: "Creative ownership does not mean attachment to an idea at the expense of quality; customer feedback is considered evidence to assess, not an order to follow blindly."
+  - id: quality_cost_tradeoff_and_professional_integrity
+    answer: "The owner will not knowingly lower ingredient quality just to reduce costs while maintaining the same price and promise. If quality is reduced, the price and customer expectation must be adjusted transparently; however, he generally rejects unprofessional compromises and wants to maintain the promised standard."
+    note: "Cost control must not be disguised as unchanged quality. Professional integrity and honest value for the customer take priority."
