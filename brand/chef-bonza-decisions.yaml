@@ -144,3 +144,10 @@ decisions:
       - "Starting from a cooking technique."
       - "A completely personal idea without a defined model."
     note: "This is the owner's stated order of usual creative starting points, not an exclusive rule for every dish."
+  - id: flavor_design_philosophy
+    answer: "Use all three approaches—balance and harmony, contrast, and surprise—according to the type of dish."
+    applications:
+      starters: "Prioritize balance and harmony of flavors."
+      main_courses: "Aim to surprise the guest with the dish."
+      desserts: "Use appealing contrasts between flavors."
+    note: "The approach is context-dependent; no single flavor principle should dominate every course."
