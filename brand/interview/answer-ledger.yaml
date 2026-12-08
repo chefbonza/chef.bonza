@@ -6,4 +6,67 @@ profile: personal-brand
 owner: Ramin Shaban
 brand_name: Chef Bonza
 language_of_interview: fa
-answers: []
+
+answers:
+  - id: positioning_primary_goal
+    status: confirmed
+    question: "What is the primary direction for Chef Bonza?"
+    answer: "Build an internationally recognized and respected professional chef identity, while also producing culinary content."
+    notes: "Content creation supports the chef's professional reputation; it does not replace the professional chef identity."
+
+  - id: culinary_scope
+    status: confirmed
+    question: "What culinary field should Chef Bonza represent?"
+    answer: "A multi-skilled chef focused on Italian and international cuisine."
+
+  - id: professional_signature
+    status: confirmed
+    question: "What best describes the professional style?"
+    answer:
+      - "Creativity and developing original dishes."
+      - "Combining technique, creativity, and respect for culinary authenticity."
+    notes: "Creativity and the combination of technique with authenticity are both important."
+
+  - id: content_pillars
+    status: confirmed
+    question: "What should audiences see in Chef Bonza's content?"
+    answer:
+      - "Professional cooking techniques and recipes."
+      - "Real behind-the-scenes kitchen work and chef life."
+      - "Creating distinctive dishes from idea to execution."
+
+  - id: target_audiences
+    status: confirmed
+    question: "Who are the intended audiences?"
+    answer:
+      - "Professional chefs and food-industry professionals."
+      - "People interested in cooking."
+      - "Restaurant owners, investors, and food brands."
+    notes: "The audience can be broad, but the brand message must remain focused."
+
+  - id: business_and_revenue_directions
+    status: confirmed
+    question: "Which future business directions matter most?"
+    answer:
+      - "Launching a restaurant or independent food brand."
+      - "Commercial collaborations with reputable brands and content partnerships."
+
+  - id: three_year_priority
+    status: confirmed
+    question: "What is the top three-year priority?"
+    answer: "Turn Chef Bonza into a recognized personal brand with professional credibility and reputable commercial collaborations."
+    notes: "This is the priority over making a restaurant launch the immediate three-year milestone; it does not rule out a restaurant later."
+
+  - id: language_strategy
+    status: confirmed
+    question: "What language strategy should the brand use?"
+    answer:
+      primary_international_brand_language: "English"
+      local_business_language: "Turkish"
+      secondary_audience_language: "Persian"
+    notes:
+      - "The brand identity, website, and core international positioning should be English-first."
+      - "Turkish is important for current business, professional relationships, and the local market in Istanbul and Türkiye."
+      - "Persian remains a complementary language for a secondary audience."
+      - "Content production should reflect current language ability; do not force spoken English before it is comfortable. Build English fluency progressively."
+      - "The user approved this proposed language strategy."
