@@ -305,3 +305,6 @@ decisions:
       importance: "Texture is as important as flavor in creating a complete dish."
       contrast: "Contrasts such as crisp and soft, creamy and delicate, or crunchy and tender make the eating experience more engaging."
     note: "The owner sees texture as a core part of the guest's experience, not merely a finishing detail. Deliberate textural contrast should enrich the dish while remaining coherent with its identity."
+  - id: temperature_in_dish_design
+    answer: "Use temperature contrast, precise serving temperatures, and temperature as a design element according to the nature of each dish; no single approach is mandatory for every plate."
+    note: "The owner's approach is context-dependent: warm-cold contrasts can enrich a dish, but each component's proper temperature and the overall eating experience determine whether contrast is useful."
