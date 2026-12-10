@@ -199,3 +199,7 @@ decisions:
   - id: protecting_team_standards_over_individual_talent
     answer: "Willing to let a highly talented team member go if, after training, feedback, and a defined opportunity to improve, the person continues to undermine discipline and team standards."
     note: "Talent is valuable, but it does not justify ongoing behavior that damages the wider team. The decision follows a fair opportunity to improve, not an immediate reaction."
+  - id: executive_chef_accountability_and_shared_credit
+    answer: "The owner is willing to accept full responsibility for a serious kitchen failure when he has sufficient authority to prevent or address it and the responsibility is justified. He also believes a strong Executive Chef should work proactively to prevent such failures rather than wait for them to happen."
+    success_credit: "Team success belongs to the whole team, not one individual. Contributions may differ in scale, and some team members may play larger roles than others, but success should be recognized as collective."
+    note: "Accountability should be aligned with actual authority and responsibility; recognize differing contributions without claiming all contributions were identical."
