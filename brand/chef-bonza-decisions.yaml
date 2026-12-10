@@ -225,3 +225,8 @@ decisions:
       - "Create a recognizable personal culinary style and signature."
       - "Build a famous international restaurant."
     note: "The owner ranked impact beyond fame and income first, followed by independence, mentorship, personal culinary identity, and an internationally famous restaurant. This is his personal definition of success, not a ranking of what others should value."
+  - id: desired_professional_legacy
+    priorities:
+      - "A philosophy that inspires future generations of chefs."
+      - "A lasting culinary brand or body of work."
+    note: "The owner places a guiding philosophy for future generations first, with a lasting brand or body of work as the next priority. The emphasis is on influence that outlives personal visibility."
