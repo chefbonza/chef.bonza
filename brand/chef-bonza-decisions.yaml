@@ -337,3 +337,8 @@ decisions:
       minimal_space: "The owner values generous negative space to create a minimal presentation focused on the food."
       contextual_application: "The amount of negative space should still be adapted to the nature of each dish; some dishes call for a more open plate, while others may need a fuller composition."
     note: "The preferred direction is minimal and intentional, but not a rigid rule. Plate composition and negative space should serve the identity and requirements of the dish."
+  - id: portion_size_philosophy
+    answer:
+      value_and_identity: "Portion size should be appropriate to the identity, quality, and price of the dish; it should be neither unnecessarily large nor too small."
+      guest_satisfaction: "The guest should feel satisfied and leave the table content."
+    note: "The owner balances a portion's fit with the dish's positioning and price against the guest's satisfaction. Generosity matters, but portion size should not be judged by quantity alone."
