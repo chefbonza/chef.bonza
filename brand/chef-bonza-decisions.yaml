@@ -257,3 +257,9 @@ decisions:
   - id: leadership_under_kitchen_pressure
     answer: "Under heavy service pressure, keep the team calm, redistribute responsibilities as needed, and manage the flow of work rather than automatically taking over execution personally."
     note: "The owner's preferred response to pressure is composed operational leadership: stabilize the team and coordinate the service so the kitchen can recover its rhythm."
+  - id: service_speed_vs_quality_under_pressure
+    answer: "When a busy service threatens food quality, slow the pace somewhat to protect the standard and temporarily limit incoming orders if necessary so the kitchen can return to its proper operating level."
+    priorities:
+      - "Protect food quality by reducing service speed when needed."
+      - "Temporarily limit order intake when necessary to prevent quality from falling further."
+    note: "The owner accepts longer waits or controlled order intake rather than allowing service pressure to undermine the food standard."
