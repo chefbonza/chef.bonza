@@ -332,3 +332,8 @@ decisions:
       unconventional_vessels: "An unconventional serving vessel can sometimes strengthen the character and story of a dish."
       vessel_as_design: "The choice of plate or vessel, including its color, shape, and material, is part of creating the food experience."
     note: "The owner treats plateware as an active design element rather than a neutral container. Unconventional choices are useful when they reinforce the dish's identity and story, not merely for novelty."
+  - id: negative_space_in_plating
+    answer:
+      minimal_space: "The owner values generous negative space to create a minimal presentation focused on the food."
+      contextual_application: "The amount of negative space should still be adapted to the nature of each dish; some dishes call for a more open plate, while others may need a fuller composition."
+    note: "The preferred direction is minimal and intentional, but not a rigid rule. Plate composition and negative space should serve the identity and requirements of the dish."
