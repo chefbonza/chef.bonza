@@ -368,3 +368,6 @@ decisions:
   - id: learning_from_inspiring_dishes
     answer: "Choose among precise recreation, analysis of the dish's flavor structure followed by a personal version, or using selected elements in a different creation, depending on the dish; the goal is to produce work with the chef's own identity."
     note: "The owner does not follow one fixed method when learning from another dish. The approach depends on what is worth learning from it, while the intended outcome is an original interpretation with a distinct personal identity."
+  - id: response_to_failed_culinary_experiments
+    answer: "Use a combination of responses depending on the circumstances: identify the cause and test again, step away and return with a clearer mind, analyze whether the underlying idea is worth redesigning, or abandon it without attachment when it no longer has sufficient potential."
+    note: "The owner's response to failure is situational rather than automatic. Persistence is balanced with reflection and the willingness to let go of an idea when further work is not justified."
