@@ -365,3 +365,6 @@ decisions:
   - id: sources_of_culinary_inspiration
     answer: "Draw inspiration from all of the following: travel and food cultures; seasonal ingredients and market discoveries; cooking techniques, food science, and personal experimentation; memories, emotions, and life experiences; and the work and ideas of other chefs, books, and specialist sources."
     note: "The owner's creative process is open to multiple sources of inspiration rather than relying on a single dominant source. These inputs can inform original dishes through personal interpretation and experimentation."
+  - id: learning_from_inspiring_dishes
+    answer: "Choose among precise recreation, analysis of the dish's flavor structure followed by a personal version, or using selected elements in a different creation, depending on the dish; the goal is to produce work with the chef's own identity."
+    note: "The owner does not follow one fixed method when learning from another dish. The approach depends on what is worth learning from it, while the intended outcome is an original interpretation with a distinct personal identity."
