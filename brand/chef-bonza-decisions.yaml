@@ -297,3 +297,6 @@ decisions:
       - "Use acidity to create contrast and complexity."
       - "Treat acidity as a structural element considered from the beginning of flavor design."
     note: "The owner's priority order places balancing richness first, followed by flavor brightness, contrast and complexity, while recognizing acidity as a foundational design consideration."
+  - id: role_of_fat_in_flavor_design
+    answer: "The role of fat depends on the type of dish; it can be a primary element or a supporting element depending on the intended result."
+    note: "The owner does not assign fat one fixed role across all cooking. Its function should be determined by the character and structure of each dish."
