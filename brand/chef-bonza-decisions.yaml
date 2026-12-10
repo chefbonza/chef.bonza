@@ -248,3 +248,6 @@ decisions:
   - id: customer_customization_and_signature_dish_integrity
     answer: "When a customer requests major changes that would undermine the identity of a signature dish, explain why those changes are not recommended and offer a suitable alternative."
     note: "Respect the customer's choice while protecting the dish's defining character; guide rather than argue or blindly accept changes that compromise the intended experience."
+  - id: honesty_in_menu_descriptions_and_marketing
+    answer: "If a dish is good but does not truly match how special or distinctive the menu description or marketing makes it sound, correct the description and promotion so they accurately reflect the dish."
+    note: "The owner prioritizes honest representation over inflated claims; the menu should set expectations the actual food can meet."
