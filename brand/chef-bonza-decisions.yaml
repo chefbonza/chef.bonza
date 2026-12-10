@@ -290,3 +290,10 @@ decisions:
       context: "The balance should be defined according to the nature of each dish; sometimes a dominant flavor is necessary, while in other dishes several flavors should be in harmony."
       restraint: "No flavor should dominate in a way that makes the overall dish incoherent or unpleasant."
     note: "The owner's approach combines a clear flavor hierarchy, purposeful contrast, context-specific balance, and restraint; balance does not mean making every flavor equally strong."
+  - id: role_of_acidity_in_flavor_design
+    priorities:
+      - "Use acidity to balance fat and richness."
+      - "Use acidity to brighten flavors and make ingredient character more vivid."
+      - "Use acidity to create contrast and complexity."
+      - "Treat acidity as a structural element considered from the beginning of flavor design."
+    note: "The owner's priority order places balancing richness first, followed by flavor brightness, contrast and complexity, while recognizing acidity as a foundational design consideration."
