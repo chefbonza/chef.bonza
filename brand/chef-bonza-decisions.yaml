@@ -362,3 +362,6 @@ decisions:
       - "Operational testing for consistent production under real restaurant service conditions."
       - "Fit with the menu's identity and culinary story."
     note: "The owner considers culinary quality, commercial viability, operational repeatability, and menu coherence jointly necessary. A dish is not ready for the menu if any one of these dimensions has been ignored."
+  - id: sources_of_culinary_inspiration
+    answer: "Draw inspiration from all of the following: travel and food cultures; seasonal ingredients and market discoveries; cooking techniques, food science, and personal experimentation; memories, emotions, and life experiences; and the work and ideas of other chefs, books, and specialist sources."
+    note: "The owner's creative process is open to multiple sources of inspiration rather than relying on a single dominant source. These inputs can inform original dishes through personal interpretation and experimentation."
