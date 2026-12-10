@@ -263,3 +263,6 @@ decisions:
       - "Protect food quality by reducing service speed when needed."
       - "Temporarily limit order intake when necessary to prevent quality from falling further."
     note: "The owner accepts longer waits or controlled order intake rather than allowing service pressure to undermine the food standard."
+  - id: evaluating_team_proposed_cooking_methods
+    answer: "When a team member proposes a different preparation method that may produce better taste or quality, test both methods and decide based on the results."
+    note: "The owner values evidence and outcomes over personal attachment to his own method; a successful improvement can inform a shared kitchen standard."
