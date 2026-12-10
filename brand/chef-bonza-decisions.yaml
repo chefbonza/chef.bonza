@@ -316,3 +316,9 @@ decisions:
       first_impression: "Aroma is an important first encounter with a dish and should stimulate the guest's appetite before tasting."
       broader_approach: "Use aroma in combination with the other approaches according to the type and character of the dish."
     note: "The owner's first priority is aroma's role in the guest's initial impression and appetite. More broadly, aroma should be designed contextually as part of the overall sensory experience, rather than by applying one formula to every dish."
+  - id: guest_sensory_experience_sequence
+    answer:
+      visual_first: "The appearance of the dish should first attract the guest's attention."
+      aroma_and_appetite: "Aroma should then stimulate appetite and build anticipation before tasting."
+      tasting_experience: "Flavor is the central experience once the guest tastes the dish, with texture contributing to the overall experience."
+    note: "The owner's preferred sequence combines visual attraction with aroma-led anticipation before tasting. This is a guiding sequence for the guest experience, not a rigid rule that every dish must follow identically."
