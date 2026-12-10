@@ -308,3 +308,6 @@ decisions:
   - id: temperature_in_dish_design
     answer: "Use temperature contrast, precise serving temperatures, and temperature as a design element according to the nature of each dish; no single approach is mandatory for every plate."
     note: "The owner's approach is context-dependent: warm-cold contrasts can enrich a dish, but each component's proper temperature and the overall eating experience determine whether contrast is useful."
+  - id: color_in_dish_design
+    answer: "Use natural ingredient colors, intentional color composition, and colors that express the identity of the dish according to its character and purpose."
+    note: "The owner's approach is context-dependent: color should contribute to visual appeal without becoming artificial decoration, and should remain coherent with the ingredients and identity of the dish."
