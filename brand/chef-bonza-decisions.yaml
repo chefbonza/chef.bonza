@@ -283,3 +283,10 @@ decisions:
       - "Precise balance and harmony among all elements of a dish."
       - "Unexpected and bold flavor combinations."
     note: "The owner's desired signature should be recognized first through exact flavor balance and coherence, then through distinctive, surprising combinations. Novelty must be supported by balance rather than replacing it."
+  - id: personal_definition_of_flavor_balance
+    answer:
+      primary_flavor: "A main flavor should define the character of the dish, while the other flavors support it."
+      contrast: "Contrasts such as sweet and sour, rich and acidic, or salty and sweet can create a harmonious experience."
+      context: "The balance should be defined according to the nature of each dish; sometimes a dominant flavor is necessary, while in other dishes several flavors should be in harmony."
+      restraint: "No flavor should dominate in a way that makes the overall dish incoherent or unpleasant."
+    note: "The owner's approach combines a clear flavor hierarchy, purposeful contrast, context-specific balance, and restraint; balance does not mean making every flavor equally strong."
