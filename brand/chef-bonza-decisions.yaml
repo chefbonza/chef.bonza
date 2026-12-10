@@ -193,3 +193,6 @@ decisions:
     approach: "Move disagreements about a decision into a private conversation rather than debating in front of the whole team, even when the chef may have analyzed the situation incorrectly."
     decision_standard: "The owner is willing to change his position when the other person's argument is scientific, logical, and beneficial to the operation; he rejects unnecessary ego and stubbornness."
     note: "Maintain team order and professional respect in public, then evaluate the substance of the disagreement privately. Authority does not mean refusing to admit an error."
+  - id: talent_vs_discipline_in_hiring
+    answer: "Choose talent over existing discipline, because the owner believes it is easier to develop discipline in a talented person than to develop exceptional talent in someone who lacks it."
+    note: "This is a hiring and development preference, not permission for ongoing misconduct; the practical limit for repeated failure to improve remains to be defined."
