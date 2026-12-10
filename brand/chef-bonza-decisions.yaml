@@ -254,3 +254,6 @@ decisions:
   - id: kitchen_error_customer_recovery_and_root_cause
     answer: "When a team member's preparation mistake reaches a customer and causes dissatisfaction, first correct or replace the dish, then investigate the cause so the mistake does not happen again."
     note: "Prioritize immediate customer recovery, then address the underlying operational or training issue; do not stop at blaming an individual."
+  - id: leadership_under_kitchen_pressure
+    answer: "Under heavy service pressure, keep the team calm, redistribute responsibilities as needed, and manage the flow of work rather than automatically taking over execution personally."
+    note: "The owner's preferred response to pressure is composed operational leadership: stabilize the team and coordinate the service so the kitchen can recover its rhythm."
