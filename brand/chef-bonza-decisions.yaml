@@ -342,3 +342,6 @@ decisions:
       value_and_identity: "Portion size should be appropriate to the identity, quality, and price of the dish; it should be neither unnecessarily large nor too small."
       guest_satisfaction: "The guest should feel satisfied and leave the table content."
     note: "The owner balances a portion's fit with the dish's positioning and price against the guest's satisfaction. Generosity matters, but portion size should not be judged by quantity alone."
+  - id: consistency_and_controlled_creativity_in_service
+    answer: "Maintain a consistent standard while allowing controlled flexibility for creativity in execution."
+    note: "The owner's approach is to standardize the expected result and quality, while leaving room for professional judgment and limited creative variation that does not undermine consistency."
