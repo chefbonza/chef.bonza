@@ -266,3 +266,6 @@ decisions:
   - id: evaluating_team_proposed_cooking_methods
     answer: "When a team member proposes a different preparation method that may produce better taste or quality, test both methods and decide based on the results."
     note: "The owner values evidence and outcomes over personal attachment to his own method; a successful improvement can inform a shared kitchen standard."
+  - id: mentoring_team_members_in_dish_creation
+    answer: "When a young chef brings an early-stage dish idea with potential but technical or flavor weaknesses, work with them to refine it, correct the weaknesses together, and recognize their contribution if the dish succeeds."
+    note: "The owner wants to develop creative ability rather than dismiss unfinished ideas or take over authorship; mentorship includes both constructive improvement and fair recognition."
