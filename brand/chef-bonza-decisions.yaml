@@ -278,3 +278,8 @@ decisions:
       if_owner_insists: "Clearly document and communicate the professional objection and do not accept responsibility for a decision that compromises the standard."
       if_disagreement_persists: "End the working relationship if the conflict over quality standards becomes ongoing and cannot be resolved."
     note: "The owner prefers constructive cost solutions first, then clear boundaries and accountability, and ultimately separation rather than repeatedly compromising professional standards."
+  - id: recognizable_culinary_signature
+    priorities:
+      - "Precise balance and harmony among all elements of a dish."
+      - "Unexpected and bold flavor combinations."
+    note: "The owner's desired signature should be recognized first through exact flavor balance and coherence, then through distinctive, surprising combinations. Novelty must be supported by balance rather than replacing it."
