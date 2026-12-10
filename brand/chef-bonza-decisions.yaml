@@ -203,3 +203,9 @@ decisions:
     answer: "The owner is willing to accept full responsibility for a serious kitchen failure when he has sufficient authority to prevent or address it and the responsibility is justified. He also believes a strong Executive Chef should work proactively to prevent such failures rather than wait for them to happen."
     success_credit: "Team success belongs to the whole team, not one individual. Contributions may differ in scale, and some team members may play larger roles than others, but success should be recognized as collective."
     note: "Accountability should be aligned with actual authority and responsibility; recognize differing contributions without claiming all contributions were identical."
+  - id: kitchen_systemization_and_employment_context
+    answer:
+      own_restaurant: "If the restaurant belongs to the owner, build systems and standards so it can maintain quality without requiring his constant presence."
+      employed_restaurant: "If working for someone else, prefer a hybrid approach but keep more of the operating method and day-to-day execution dependent on his direct leadership and personal method."
+    rationale: "The owner believes that in Türkiye and many other countries, an employer may see a chef as replaceable if the operation no longer depends on them, and may end the employment relationship without proper prior coordination or fair settlement of entitlements."
+    note: "This reflects the owner's concern about employment security and leverage, not a universal claim about employers or labor law. Distinguish legitimate professional value and leadership from deliberately withholding essential documentation or creating unsafe single-person dependencies."
