@@ -272,3 +272,9 @@ decisions:
   - id: creative_credit_and_executive_chef_accountability
     answer: "Treat the credit as shared and clearly explain each person's contribution, while also accepting that the Executive Chef may receive and own overall responsibility or recognition for the kitchen's final work."
     note: "The owner balances fair attribution to the person whose idea it was with the Executive Chef's broader responsibility for guidance, development, and the final kitchen result. Shared credit should not erase the original creator's contribution, and leadership responsibility does not mean claiming sole authorship."
+  - id: owner_pressure_to_reduce_food_quality
+    answer:
+      first_response: "Propose an alternative that controls costs without lowering the promised food quality."
+      if_owner_insists: "Clearly document and communicate the professional objection and do not accept responsibility for a decision that compromises the standard."
+      if_disagreement_persists: "End the working relationship if the conflict over quality standards becomes ongoing and cannot be resolved."
+    note: "The owner prefers constructive cost solutions first, then clear boundaries and accountability, and ultimately separation rather than repeatedly compromising professional standards."
