@@ -345,3 +345,9 @@ decisions:
   - id: consistency_and_controlled_creativity_in_service
     answer: "Maintain a consistent standard while allowing controlled flexibility for creativity in execution."
     note: "The owner's approach is to standardize the expected result and quality, while leaving room for professional judgment and limited creative variation that does not undermine consistency."
+  - id: menu_design_priorities
+    priorities:
+      - "A short, focused menu with a limited number of genuinely excellent dishes."
+      - "A menu with a clear identity that communicates the restaurant's culinary story and philosophy."
+      - "A menu that is operationally and financially sound, considering ingredient costs, service speed, and profitability."
+    note: "The owner's menu philosophy prioritizes focus and excellence, then a clear culinary identity, while requiring commercial and operational viability. Variety for its own sake is not the goal."
