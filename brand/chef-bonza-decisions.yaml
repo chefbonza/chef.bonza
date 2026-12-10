@@ -354,3 +354,11 @@ decisions:
   - id: removing_popular_dish_from_menu
     answer: "If a popular dish no longer aligns with the restaurant's standards or identity, first examine possible ways to correct it; remove it if its quality and identity cannot be preserved."
     note: "The owner does not remove a commercially successful dish impulsively, but sales alone are not sufficient reason to keep it. The decision follows an honest attempt to restore alignment with the restaurant's standards and identity."
+  - id: new_dish_development_requirements
+    answer: "All of the following are essential before adding a new dish to the menu: repeated tasting and recipe refinement; accurate food-cost and selling-price calculations; verification that the dish can be produced consistently during real service; and alignment with the menu's identity and story."
+    requirements:
+      - "Repeated testing and refinement until the desired flavor and quality are achieved."
+      - "Accurate food-cost calculation and selling-price evaluation."
+      - "Operational testing for consistent production under real restaurant service conditions."
+      - "Fit with the menu's identity and culinary story."
+    note: "The owner considers culinary quality, commercial viability, operational repeatability, and menu coherence jointly necessary. A dish is not ready for the menu if any one of these dimensions has been ignored."
