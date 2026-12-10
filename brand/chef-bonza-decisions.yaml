@@ -322,3 +322,8 @@ decisions:
       aroma_and_appetite: "Aroma should then stimulate appetite and build anticipation before tasting."
       tasting_experience: "Flavor is the central experience once the guest tastes the dish, with texture contributing to the overall experience."
     note: "The owner's preferred sequence combines visual attraction with aroma-led anticipation before tasting. This is a guiding sequence for the guest experience, not a rigid rule that every dish must follow identically."
+  - id: plating_and_presentation_style
+    answer:
+      artistic_creativity: "The presentation should be artistic and creative, with the plate able to evoke the feeling of an artwork."
+      natural_freedom: "The presentation should also feel natural and free, without looking excessively engineered or artificial."
+    note: "The owner's preferred plating language combines artistic creativity with a natural, effortless quality. Visual expression should feel intentional but not overworked or artificial."
