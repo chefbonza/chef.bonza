@@ -300,3 +300,8 @@ decisions:
   - id: role_of_fat_in_flavor_design
     answer: "The role of fat depends on the type of dish; it can be a primary element or a supporting element depending on the intended result."
     note: "The owner does not assign fat one fixed role across all cooking. Its function should be determined by the character and structure of each dish."
+  - id: role_of_texture_in_dish_creation
+    answer:
+      importance: "Texture is as important as flavor in creating a complete dish."
+      contrast: "Contrasts such as crisp and soft, creamy and delicate, or crunchy and tender make the eating experience more engaging."
+    note: "The owner sees texture as a core part of the guest's experience, not merely a finishing detail. Deliberate textural contrast should enrich the dish while remaining coherent with its identity."
