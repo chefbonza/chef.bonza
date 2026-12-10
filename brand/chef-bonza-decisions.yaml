@@ -196,3 +196,6 @@ decisions:
   - id: talent_vs_discipline_in_hiring
     answer: "Choose talent over existing discipline, because the owner believes it is easier to develop discipline in a talented person than to develop exceptional talent in someone who lacks it."
     note: "This is a hiring and development preference, not permission for ongoing misconduct; the practical limit for repeated failure to improve remains to be defined."
+  - id: protecting_team_standards_over_individual_talent
+    answer: "Willing to let a highly talented team member go if, after training, feedback, and a defined opportunity to improve, the person continues to undermine discipline and team standards."
+    note: "Talent is valuable, but it does not justify ongoing behavior that damages the wider team. The decision follows a fair opportunity to improve, not an immediate reaction."
