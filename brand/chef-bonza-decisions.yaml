@@ -245,3 +245,6 @@ decisions:
   - id: creative_dish_audience_and_continuous_improvement
     answer: "When a dish he believes in does not appeal to most customers, first try to recommend it to people whose tastes and preferences are compatible with it, while continuing to work consistently on improving the dish."
     note: "The owner does not treat broad popularity as the only measure of a dish's value, but neither does he use a niche audience as an excuse to stop improving. Audience fit and ongoing refinement are both important."
+  - id: customer_customization_and_signature_dish_integrity
+    answer: "When a customer requests major changes that would undermine the identity of a signature dish, explain why those changes are not recommended and offer a suitable alternative."
+    note: "Respect the customer's choice while protecting the dish's defining character; guide rather than argue or blindly accept changes that compromise the intended experience."
