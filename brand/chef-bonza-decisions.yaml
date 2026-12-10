@@ -311,3 +311,8 @@ decisions:
   - id: color_in_dish_design
     answer: "Use natural ingredient colors, intentional color composition, and colors that express the identity of the dish according to its character and purpose."
     note: "The owner's approach is context-dependent: color should contribute to visual appeal without becoming artificial decoration, and should remain coherent with the ingredients and identity of the dish."
+  - id: aroma_in_dish_creation
+    answer:
+      first_impression: "Aroma is an important first encounter with a dish and should stimulate the guest's appetite before tasting."
+      broader_approach: "Use aroma in combination with the other approaches according to the type and character of the dish."
+    note: "The owner's first priority is aroma's role in the guest's initial impression and appetite. More broadly, aroma should be designed contextually as part of the overall sensory experience, rather than by applying one formula to every dish."
