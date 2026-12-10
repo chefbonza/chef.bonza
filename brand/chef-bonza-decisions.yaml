@@ -351,3 +351,6 @@ decisions:
       - "A menu with a clear identity that communicates the restaurant's culinary story and philosophy."
       - "A menu that is operationally and financially sound, considering ingredient costs, service speed, and profitability."
     note: "The owner's menu philosophy prioritizes focus and excellence, then a clear culinary identity, while requiring commercial and operational viability. Variety for its own sake is not the goal."
+  - id: removing_popular_dish_from_menu
+    answer: "If a popular dish no longer aligns with the restaurant's standards or identity, first examine possible ways to correct it; remove it if its quality and identity cannot be preserved."
+    note: "The owner does not remove a commercially successful dish impulsively, but sales alone are not sufficient reason to keep it. The decision follows an honest attempt to restore alignment with the restaurant's standards and identity."
