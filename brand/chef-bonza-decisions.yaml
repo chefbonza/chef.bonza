@@ -3,6 +3,8 @@ brand: Chef Bonza
 owner: Ramin Shaban
 record_status: owner-confirmed
 interview_language: fa
+interview_status: closed
+closure_note: "The owner chose to conclude the discovery interview here. The final proposed question about documenting successful new dishes was not answered and is not treated as an owner-confirmed decision."
 decisions:
   - id: positioning_primary_goal
     answer: "Build an internationally recognized and respected professional chef identity while producing culinary content."
